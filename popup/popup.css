@@ -1,0 +1,5 @@
+body { width: 300px; padding: 15px; font-family: sans-serif; }
+button { width: 100%; padding: 10px; margin-bottom: 10px; cursor: pointer; }
+#projectList { margin-bottom: 15px; font-size: 14px; }
+.project-item { padding: 5px; border-bottom: 1px solid #ccc; cursor: pointer; }
+.project-item:hover { background-color: #f0f0f0; }

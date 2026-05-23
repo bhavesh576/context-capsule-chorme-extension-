@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 300px; padding: 15px; font-family: sans-serif; }
+    button { width: 100%; padding: 10px; margin-bottom: 10px; cursor: pointer; font-weight: bold; }
+    #projectList { margin-bottom: 15px; font-size: 14px; max-height: 150px; overflow-y: auto; border: 1px solid #ddd; padding: 5px; }
+    .project-item { padding: 8px; border-bottom: 1px solid #eee; cursor: pointer; }
+    .project-item:hover { background-color: #f0f0f0; }
+    #status { font-size: 12px; color: #666; margin-bottom: 10px; font-style: italic; }
+    
+    /* New style for the Clear button */
+    .danger-btn { background-color: #fce8e6; border: 1px solid #ea4335; color: #c5221f; margin-top: 5px; }
+  </style>
+</head>
+<body>
+  <h3>💊 Context Capsule</h3>
+  
+  <button id="saveBtn" style="background-color: #e3faf2; border: 1px solid #20c997;">Save Current Context</button>
+  
+  <h4>Saved Projects:</h4>
+  <div id="status">No context selected yet.</div>
+  <div id="projectList">
+    </div>
+
+  <button id="injectBtn" style="background-color: #e8f0fe; border: 1px solid #1a73e8;">Inject Selected Context</button>
+  
+  <button id="clearBtn" class="danger-btn">Clear All Projects</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>

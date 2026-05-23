@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "Context Capsule",
+  "version": "1.2",
+  "description": "Transfer project context seamlessly between AI platforms.",
+  "action": {
+    "default_popup": "popup/popup.html"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://chatgpt.com/*",
+        "*://*.chatgpt.com/*",
+        "*://gemini.google.com/*"
+      ],
+      "js": ["scripts/content.js"]
+    }
+  ],
+  "commands": {
+    "save-context": {
+      "suggested_key": {
+        "default": "Alt+S",
+        "mac": "Alt+S"
+      },
+      "description": "Save current chat context"
+    },
+    "inject-context": {
+      "suggested_key": {
+        "default": "Alt+V",
+        "mac": "Alt+V"
+      },
+      "description": "Inject the selected context"
+    }
+  },
+  "host_permissions": [
+    "*://chatgpt.com/*",
+    "*://*.chatgpt.com/*",
+    "*://gemini.google.com/*"
+  ]
+}
